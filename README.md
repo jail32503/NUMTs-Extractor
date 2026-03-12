@@ -19,7 +19,7 @@ The application provides a user-friendly browser interface for uploading sequenc
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/numt-extractor.git
+   git clone https://github.com/jail32503/NUMTs-Extractor.git
    cd numt-extractor
    ```
 
